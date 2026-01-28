@@ -1,0 +1,19 @@
+{
+  "Group": "slp.hytale",
+  "Name": "SLPEngine",
+  "Version": "1.0.0",
+  "Description": "The Public Base API for Mods / Plugins created by Stunter",
+  "Authors": [
+    {
+      "Name": "Stunter",
+      "Email": "",
+      "Url": "https://stunter.dev"
+    }
+  ],
+  "Website": "stunter.dev",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "slp.hytale.engine.SLPEngine"
+}
